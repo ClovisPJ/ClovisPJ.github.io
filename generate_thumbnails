@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# Check ImageMagick installation
+if ! command -v convert &> /dev/null; then
+    echo "Error: ImageMagick is not installed."
+    echo "Install with: sudo apt install imagemagick"
+    exit 1
+fi
+
+# Create output directory
+mkdir -p static/thumbnails
+
+# Compress all PNG files in static/
+for f in static/*.png; do
+    [ -f "$f" ] || continue
+
+    filename=$(basename "$f")
+
+    echo "Compressing: $filename"
+
+    convert "$f" \
+        -resize '800x800>' \
+        -define png:compression-level=9 \
+        "static/thumbnails/$filename"
+
+done
+
+echo "Compression complete."
