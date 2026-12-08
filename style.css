@@ -19,6 +19,11 @@ figure {
     width: 50%;
     height: auto;
 }
+@media (max-width: 600px) {
+    figure {
+        width: 80%;
+    }
+}
 #footer{
     height: 400px;
 }
