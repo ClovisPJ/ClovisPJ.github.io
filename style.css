@@ -2,7 +2,8 @@ body {
 	max-width: 1000px;
 	margin: auto;
 	font: 18px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-	color: #4b4b4b
+	color: #4b4b4b;
+	width: 80%;
 }
 a {
 	color: #4b4b4b;
@@ -18,6 +19,11 @@ figure {
     margin-right: auto;
     width: 50%;
     height: auto;
+}
+article {
+	margin: auto;
+	white-space: pre-line;
+	width: 80%;
 }
 @media (max-width: 600px) {
     figure {
